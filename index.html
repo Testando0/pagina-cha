@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chá — Momento de Calma</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #f5e6d3 0%, #e8d5b7 50%, #d4b896 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #4a3728;
+    padding: 20px;
+  }
+  .container {
+    max-width: 600px;
+    text-align: center;
+  }
+  .xicara {
+    font-size: 100px;
+    margin-bottom: 20px;
+    animation: vapor 3s ease-in-out infinite;
+  }
+  @keyframes vapor {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+  h1 {
+    font-size: 2.5em;
+    margin-bottom: 15px;
+    color: #5c4033;
+  }
+  .subtitulo {
+    font-size: 1.2em;
+    font-style: italic;
+    margin-bottom: 40px;
+    color: #6b5240;
+  }
+  .tipos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-top: 30px;
+  }
+  .card {
+    background: rgba(255,255,255,0.5);
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid rgba(92,64,51,0.2);
+    transition: transform 0.3s;
+  }
+  .card:hover {
+    transform: translateY(-5px);
+    background: rgba(255,255,255,0.7);
+  }
+  .card .emoji {
+    font-size: 2.5em;
+    display: block;
+    margin-bottom: 10px;
+  }
+  .card h3 {
+    color: #5c4033;
+    margin-bottom: 5px;
+  }
+  .card p {
+    font-size: 0.9em;
+    color: #6b5240;
+  }
+  .frase {
+    margin-top: 40px;
+    padding: 20px;
+    background: rgba(255,255,255,0.4);
+    border-radius: 10px;
+    font-style: italic;
+    color: #5c4033;
+  }
+  footer {
+    margin-top: 30px;
+    font-size: 0.85em;
+    color: #8b7355;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="xicara">☕</div>
+    <h1>Hora do Chá</h1>
+    <p class="subtitulo">Um momento de pausa para a alma</p>
+
+    <div class="tipos">
+      <div class="card">
+        <span class="emoji">🌿</span>
+        <h3>Chá Verde</h3>
+        <p>Frescor e energia</p>
+      </div>
+      <div class="card">
+        <span class="emoji">🌸</span>
+        <h3>Chá de Camomila</h3>
+        <p>Suavidade e relaxamento</p>
+      </div>
+      <div class="card">
+        <span class="emoji">🍑</span>
+        <h3>Chá de Pêssego</h3>
+        <p>Doçura e alegrias</p>
+      </div>
+      <div class="card">
+        <span class="emoji">🫚</span>
+        <h3>Chá de Gengibre</h3>
+        <p>Aconchego e força</p>
+      </div>
+    </div>
+
+    <div class="frase">
+      "A vida é como o chá: precisa de tempo quente para liberar todo o seu sabor."
+    </div>
+
+    <footer>Feito com carinho e uma boa xícara ☕</footer>
+  </div>
+</body>
+</html>
